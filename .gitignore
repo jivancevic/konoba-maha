@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude: only the shared settings are committed
+.claude/*
+!.claude/settings.json
+
+# impeccable: config.json is shared; these are per machine
+.impeccable/hook.cache.json
+.impeccable/config.local.json
