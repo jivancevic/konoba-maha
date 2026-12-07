@@ -4,7 +4,7 @@
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
 <!-- END:nextjs-agent-rules -->
 
-Every change follows `~/.agents/STANDARDS.md` (unit of work, branches, PR body, gates, `/ship`). This file keeps only this repo's facts.
+Every change follows `~/.agents/STANDARDS.md` (unit of work, branches, PR body, gates, `/land`). This file keeps only this repo's facts.
 
 ## How work ships
 
